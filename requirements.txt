@@ -1,4 +1,4 @@
 streamlit
 pandas
 tradingview-ta
-tradingview-screener
+git+https://github.com/shner-elmo/TradingView-Screener.git
